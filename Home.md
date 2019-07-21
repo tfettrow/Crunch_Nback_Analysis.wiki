@@ -1,0 +1,19 @@
+Follow these steps to install in your Rstudio:
+
+1) install(devtools) in R studio 
+# install.packages("devtools")
+# library(devtools)
+2) install package
+# install_github("kbroman/broman")
+
+Follow these steps to install and allow editing of the scripts:
+1) copy the repository's https url for cloning
+2) In Rstudio choose "File" "New Project"
+3) Choose the "version control" option and insert the repository url
+
+Using the function in R
+This function is very rigid in expecting specific folder structure and file names!
+Folder Structure and File Names:
+
+1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path")
+
