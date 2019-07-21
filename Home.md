@@ -1,7 +1,7 @@
-Follow these steps to install in your Rstudio:
+#Follow these steps to install in your Rstudio:
 
 1) install(devtools) in R studio 
-# install.packages("devtools")
+ install.packages("devtools")
 # library(devtools)
 2) install package
 # install_github("kbroman/broman")
