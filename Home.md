@@ -1,19 +1,25 @@
-#Follow these steps to install in your Rstudio:
+# Installing the package
+## Follow these steps to install in your Rstudio:
 
 1) install(devtools) in R studio 
- install.packages("devtools")
-# library(devtools)
+* install.packages("devtools")
+* library(devtools)
 2) install package
-# install_github("kbroman/broman")
+* install_github("kbroman/broman")
 
-Follow these steps to install and allow editing of the scripts:
+## Follow these steps to install and allow editing of the scripts:
 1) copy the repository's https url for cloning
 2) In Rstudio choose "File" "New Project"
 3) Choose the "version control" option and insert the repository url
 
-Using the function in R
+# Using the function in R
 This function is very rigid in expecting specific folder structure and file names!
 Folder Structure and File Names:
+* Subject Folder
+  * Raw
+    * MRI_files
+    * Nback_files
+      * Nback_results.xlsx
 
 1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path")
-
+2) Common errors are due to inverted "/" and if using data on shared drive it is necessary to include "//cifs.rc.ufl.edu"
