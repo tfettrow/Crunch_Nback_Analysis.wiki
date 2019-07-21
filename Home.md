@@ -5,7 +5,7 @@
 * install.packages("devtools")
 * library(devtools)
 2) install package
-* install_github("kbroman/broman")
+* install_github("tfettrow/analyze_nback_subject")
 
 ## Follow these steps to install and allow editing of the scripts:
 1) copy the repository's https url for cloning
