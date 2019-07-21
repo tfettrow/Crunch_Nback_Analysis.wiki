@@ -24,6 +24,6 @@ This function is very rigid in expecting specific folder structure and file name
     * MRI_files
     * Nback_files
       * Nback_results.xlsx
-
+## Run the function
 1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path")
 2) Common errors are due to inverted "/" and if using data on shared drive it is necessary to include "//cifs.rc.ufl.edu"
