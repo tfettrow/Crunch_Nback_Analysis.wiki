@@ -16,6 +16,10 @@
 This function is very rigid in expecting specific folder structure and file names!
 Folder Structure and File Names:
 * Subject Folder
+  * Figures (would typically be created by a shell script in beginning phases of MRI analysis)
+  * Processed (would typically be created by a shell script in beginning phases of MRI analysis)
+    * MRI_files
+    * Nback_files
   * Raw
     * MRI_files
     * Nback_files
