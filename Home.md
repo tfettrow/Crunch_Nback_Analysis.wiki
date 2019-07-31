@@ -14,7 +14,7 @@
 
 # Using the function in R
 This function is very rigid in expecting specific folder structure and file names!
-## Folder Structure and File Names (see [Crunch Shell Scripts repo](https://github.com/tfettrow/Crunch_Shell_Scripts):
+## Folder Structure and File Names (see [Crunch Shell Scripts repo](https://github.com/tfettrow/Crunch_Shell_Scripts)):
 * Subject Folder
   * Figures (would typically be created by a shell script in beginning phases of MRI analysis)
   * Processed (would typically be created by a shell script in beginning phases of MRI analysis)
@@ -27,8 +27,8 @@ This function is very rigid in expecting specific folder structure and file name
 ## Run the function
 1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
 2) Common errors 
-* inverted "/" 
-* subject path is not appropriate for current working directory (check working directory by using getwd()
+    * inverted "/" 
+    * subject path is not appropriate for current working directory (check working directory by using getwd()
 
 
 ## How to Push and Pull for updates
