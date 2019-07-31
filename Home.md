@@ -7,7 +7,7 @@
 2) install package
 * install_github("tfettrow/analyze_nback_subject")
 
-## Follow these steps to install and allow editing of the scripts:
+## Follow these steps to install and allow contribution to repository:
 1) copy the repository's https url for cloning
 2) In Rstudio choose "File" "New Project"
 3) Choose the "version control" option and insert the repository url
