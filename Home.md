@@ -12,7 +12,7 @@
 2) In Rstudio choose "File" "New Project"
 3) Choose the "version control" option and insert the repository url
 
-# Using the function in R
+# Using the functions in R
 This function is very rigid in expecting specific folder structure and file names!
 ## Folder Structure and File Names (see [Crunch Shell Scripts repo](https://github.com/tfettrow/Crunch_Shell_Scripts) for more info):
 * Subject Folder
@@ -26,13 +26,16 @@ This function is very rigid in expecting specific folder structure and file name
       * Nback_results.xlsx
 
 ## Run subject level analysis function
-1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
-2) Common errors 
+1) Call the function crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
+
+## Run group level analysis function
+1) Call the function crunchanalysis::analyze_nback_subject=(c("Pilot_Study_Data/CrunchPilot02", "Pilot_Study_Data/CrunchPilot03"))
+
+## Common errors 
     * inverted "/" 
     * subject path is not appropriate for current working directory (check working directory by using getwd()
 
-## Run group level analysis function
-1) ...
+
 
 ## How to Push and Pull for updates
 1) ...
