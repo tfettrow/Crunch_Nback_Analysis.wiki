@@ -24,12 +24,15 @@ This function is very rigid in expecting specific folder structure and file name
     * MRI_files
     * Nback_files
       * Nback_results.xlsx
-## Run the function
+
+## Run subject level analysis function
 1) Should be able to call the function by typing crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
 2) Common errors 
     * inverted "/" 
     * subject path is not appropriate for current working directory (check working directory by using getwd()
 
+## Run group level analysis function
+1) ...
 
 ## How to Push and Pull for updates
 1) ...
