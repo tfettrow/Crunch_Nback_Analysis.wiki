@@ -1,5 +1,6 @@
 # Installing the package
-## Follow these steps to install in your Rstudio:
+
+## Simplest Option: Follow these steps to install in your Rstudio:
 
 1) install(devtools) in R studio 
 * install.packages("devtools")
@@ -7,7 +8,7 @@
 2) install package
 * install_github("tfettrow/analyze_nback_subject")
 
-## Follow these steps to install and allow contribution to repository:
+## Other Option: Follow these steps to install and allow updates through version control:
 1) copy the repository's https url for cloning
 2) In Rstudio choose "File" "New Project"
 3) Choose the "version control" option and insert the repository url
@@ -29,14 +30,14 @@ This function is very rigid in expecting specific folder structure and file name
 1) Call the function crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
 
 ## Run group level analysis function
-1) Call the function crunchanalysis::analyze_nback_subject=(c("Pilot_Study_Data/CrunchPilot02", "Pilot_Study_Data/CrunchPilot03"))
+1) Call the function crunchanalysis::analyze_nback_subject=(c("file path of subject 1", "file path of subject 2", "file path of subject N"))
 
 ## Common errors 
     * inverted "/" 
-    * subject path is not appropriate for current working directory (check working directory by using getwd()
+    * subject path is not appropriate for current working directory (check working directory by using getwd())
 
 
 
-## How to Push and Pull for updates
+## Pull for updates
 1) ...
 
