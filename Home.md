@@ -38,6 +38,7 @@ This function is very rigid in expecting specific folder structure and file name
 
 
 
-## Pull for updates
-1) ...
+## Pull for updates 
+1) If you chose the "Simplest Option" for install, then simply reinstalling should pull updates
+2) If you have the "Other Option" and have version control setup in R, then click the pull button in top right of rstudio
 
