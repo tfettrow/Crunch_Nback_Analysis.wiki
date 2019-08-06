@@ -30,7 +30,7 @@ This function is very rigid in expecting specific folder structure and file name
 1) Call the function crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
 
 ## Run group level analysis function
-1) Call the function crunchanalysis::analyze_nback_subject=(c("file path of subject 1", "file path of subject 2", "file path of subject N"))
+1) Call the function crunchanalysis::analyze_nback_group=(c("file path of subject 1", "file path of subject 2", "file path of subject N"))
 
 ## Common errors 
     * inverted "/" 
