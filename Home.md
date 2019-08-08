@@ -3,10 +3,10 @@
 ## Simplest Option - Follow these steps to install in your Rstudio:
 
 1) install(devtools) in R studio 
-  * install.packages("devtools")
-  * library(devtools)
+    * install.packages("devtools")
+    * library(devtools)
 2) install package
-  * install_github("tfettrow/analyze_nback_subject")
+    * install_github("tfettrow/analyze_nback_subject")
 
 ## Other Option - Follow these steps to install and allow updates through version control:
 1) copy the repository's https url for cloning
