@@ -35,6 +35,7 @@ This function is very rigid in expecting specific folder structure and file name
 ## Common errors 
     * inverted "/" 
     * subject path is not appropriate for current working directory (check working directory by using getwd())
+    * syntax for arguments, especially the group function, is easy to miss something.. pay close attention to syntax shown above
 
 
 
