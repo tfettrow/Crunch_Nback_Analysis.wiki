@@ -9,9 +9,10 @@
     * install_github("tfettrow/analyze_nback_subject")
 
 ## Other Option - Follow these steps to install and allow updates through version control:
-1) copy the repository's https url for cloning
-2) In Rstudio choose "File" "New Project"
-3) Choose the "version control" option and insert the repository url
+1) Point your Rstudio to Git.exe
+2) copy the repository's https url for cloning
+3) In Rstudio choose "File" "New Project"
+4) Choose the "version control" option and insert the repository url
 
 # Using the functions in R
 This function is very rigid in expecting specific folder structure and file names!
