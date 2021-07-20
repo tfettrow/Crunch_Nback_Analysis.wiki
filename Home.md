@@ -27,6 +27,11 @@ This function is very rigid in expecting specific folder structure and file name
     * Nback_files
       * Nback_results.xlsx
 
+## Export Eprime to Excel
+1) Open Results file in Eprime
+2) Export this file via Excel and save as nback_results.txt
+3) Save nback_results.txt as nback_results.xlsx
+
 ## Run subject level analysis function
 1) Call the function crunchanalysis::analyze_nback_subject("replace with subject folder path with respect to current working directory")
 
